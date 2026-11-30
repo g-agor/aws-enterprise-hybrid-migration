@@ -39,7 +39,7 @@ The strongSwan gateway provides IPsec connectivity and forwards traffic between 
 
 Two AWS VPN tunnels are configured and have been independently tested, including manual tunnel switching and recovery.
 
-**Static routing does not provide automatic route withdrawal or tunnel failover.** The current implementation requires operator intervention to switch between tunnels.
+**Automatic tunnel failover was not configured.** The current implementation requires operator intervention to switch between tunnels. Static routing does not provide BGP route advertisement or withdrawal, but automatic failover could be added through dead peer detection and suitable strongSwan routing.
 
 AWS-side infrastructure routing is managed through Terraform, while on-premises host routing and strongSwan configuration are administered separately.
 
@@ -58,7 +58,7 @@ AWS-side infrastructure routing is managed through Terraform, while on-premises 
 - Network prefix changes require manual route updates.
 - Route management becomes less scalable as networks expand.
 - No dynamic route advertisement or withdrawal.
-- VPN recovery requires manual intervention.
+- VPN recovery requires manual intervention in the current configuration.
 
 A larger enterprise environment with multiple sites, changing network prefixes or stronger availability requirements could benefit from BGP-based dynamic routing.
 

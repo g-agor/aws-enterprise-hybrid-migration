@@ -74,6 +74,8 @@ Migrated an on-premises PostgreSQL 16 database to Amazon RDS for PostgreSQL 16 u
 
 [View full-size migration and cutover diagram](docs/diagrams/migration-cutover-16x9.png)
 
+> **Correction to the diagram:** after final cutover, only `/db-health` is recorded as verified. The other endpoints shown under post-cutover validation were not recorded as retested.
+
 ### Migration Approach
 
 1. Prepared the source PostgreSQL database.
@@ -233,8 +235,6 @@ Demonstrated capabilities include:
 
 ## Documentation
 
-- [GitHub setup](docs/github-setup.md)
-- [Terraform workflow](docs/terraform-workflow.md)
 - [Architecture Decision Records](docs/adr/)
 - [Migration and Recovery Runbook](docs/migration/migration-runbook.md)
 
